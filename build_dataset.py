@@ -1,1 +1,214 @@
-IiIiDQpCdWlsZCBhIHNlYXJjaGFibGUgZGF0YXNldCBmcm9tIEh5ZHJhIEpTT04gc291cmNlIGxpbmtzLg0KDQpSZWFkcyBhIGxpc3Qgb2YgVVJMcyBmcm9tIGEgbWFya2Rvd24vdGV4dCBmaWxlLCBmZXRjaGVzIGVhY2ggSlNPTiwNCm5vcm1hbGl6ZXMgdGhlIGVudHJpZXMgaW50byBhIGNvbW1vbiBzY2hlbWEsIGFuZCBzYXZlcyB0aGUgcmVzdWx0DQp0byBKU09OLCBDU1YsIGFuZCBTUUxpdGUgZm9ybWF0cyBmb3Igc2VhcmNoaW5nLg0KDQpVc2FnZToNCiAgICBweXRob24gYnVpbGRfZGF0YXNldC5weQ0KIiIiDQoNCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMNCg0KaW1wb3J0IGNvbmN1cnJlbnQuZnV0dXJlcw0KaW1wb3J0IGNzdg0KaW1wb3J0IGpzb24NCmltcG9ydCByZQ0KaW1wb3J0IHNxbGl0ZTMNCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aA0KZnJvbSB0eXBpbmcgaW1wb3J0IEFueQ0KDQppbXBvcnQgcmVxdWVzdHMNCg0KIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCiMgQ29uZmlndXJhdGlvbg0KIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCg0KU09VUkNFX0ZJTEUgPSBQYXRoKCJDOi9Vc2Vycy9qb2huL0Rvd25sb2Fkcy9VbnRpdGxlZC0xLm1kIikNCk9VVFBVVF9ESVIgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50IC8gIm91dHB1dCINCk9VVFBVVF9ESVIubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQ0KDQpDT01CSU5FRF9KU09OID0gT1VUUFVUX0RJUiAvICJhbGxfZ2FtZXMuanNvbiINCkNTVl9GSUxFID0gT1VUUFVUX0RJUiAvICJhbGxfZ2FtZXMuY3N2Ig0KU1FMSVRFX0RCID0gT1VUUFVUX0RJUiAvICJhbGxfZ2FtZXMuZGIiDQoNClJFUVVFU1RfVElNRU9VVCA9IDMwICAjIHNlY29uZHMNCk1BWF9XT1JLRVJTID0gOCAgIyBwYXJhbGxlbCBkb3dubG9hZHMNCg0KDQpkZWYgZXh0cmFjdF91cmxzKG1hcmtkb3duX3BhdGg6IFBhdGgpIC0+IGxpc3Rbc3RyXToNCiAgICAiIiJFeHRyYWN0IGh0dHAocykgVVJMcyBmcm9tIGEgbWFya2Rvd24vdGV4dCBmaWxlLCBvbmUgcGVyIGxpbmUuIiIiDQogICAgdXJsczogbGlzdFtzdHJdID0gW10NCiAgICB1cmxfcGF0dGVybiA9IHJlLmNvbXBpbGUociJodHRwcz86Ly9bXlxzXCldKyIpDQogICAgd2l0aCBtYXJrZG93bl9wYXRoLm9wZW4oInIiLCBlbmNvZGluZz0idXRmLTgiKSBhcyBmOg0KICAgICAgICBmb3IgbGluZSBpbiBmOg0KICAgICAgICAgICAgbGluZSA9IGxpbmUuc3RyaXAoKQ0KICAgICAgICAgICAgaWYgbm90IGxpbmU6DQogICAgICAgICAgICAgICAgY29udGludWUNCiAgICAgICAgICAgIG1hdGNoID0gdXJsX3BhdHRlcm4uc2VhcmNoKGxpbmUpDQogICAgICAgICAgICBpZiBtYXRjaDoNCiAgICAgICAgICAgICAgICB1cmwgPSBtYXRjaC5ncm91cCgwKS5yc3RyaXAoIiksLiIpDQogICAgICAgICAgICAgICAgdXJscy5hcHBlbmQodXJsKQ0KICAgIHJldHVybiB1cmxzDQoNCg0KZGVmIGZldGNoX2pzb24odXJsOiBzdHIpIC0+IGRpY3Rbc3RyLCBBbnldIHwgTm9uZToNCiAgICAiIiJGZXRjaCBhIHNpbmdsZSBKU09OIFVSTCBhbmQgcmV0dXJuIHRoZSBwYXJzZWQgZGljdCwgb3IgTm9uZSBvbiBmYWlsdXJlLiIiIg0KICAgIHRyeToNCiAgICAgICAgcmVzcCA9IHJlcXVlc3RzLmdldCh1cmwsIHRpbWVvdXQ9UkVRVUVTVF9USU1FT1VULCBoZWFkZXJzPXsiVXNlci1BZ2VudCI6ICJNb3ppbGxhLzUuMCJ9KQ0KICAgICAgICByZXNwLnJhaXNlX2Zvcl9zdGF0dXMoKQ0KICAgICAgICByZXR1cm4gcmVzcC5qc29uKCkNCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGV4YzogICMgbm9xYTogQkxFMDAxDQogICAgICAgIHByaW50KGYiICBbRVJST1JdIHt1cmx9OiB7ZXhjfSIpDQogICAgICAgIHJldHVybiBOb25lDQoNCg0KZGVmIG5vcm1hbGl6ZV9lbnRyeShzb3VyY2VfbmFtZTogc3RyLCBlbnRyeTogZGljdFtzdHIsIEFueV0pIC0+IGRpY3Rbc3RyLCBBbnldOg0KICAgICIiIk5vcm1hbGl6ZSBhIHNpbmdsZSBkb3dubG9hZCBlbnRyeSBpbnRvIGEgY29tbW9uIHNjaGVtYS4iIiINCiAgICByZXR1cm4gew0KICAgICAgICAic291cmNlIjogc291cmNlX25hbWUsDQogICAgICAgICJ0aXRsZSI6IGVudHJ5LmdldCgidGl0bGUiLCAiIiksDQogICAgICAgICJ1cmlzIjogZW50cnkuZ2V0KCJ1cmlzIiwgW10pLA0KICAgICAgICAicHJpbWFyeV91cmkiOiBlbnRyeS5nZXQoInVyaXMiLCBbTm9uZV0pWzBdIGlmIGVudHJ5LmdldCgidXJpcyIpIGVsc2UgTm9uZSwNCiAgICAgICAgInVwbG9hZF9kYXRlIjogZW50cnkuZ2V0KCJ1cGxvYWREYXRlIiwgIiIpLA0KICAgICAgICAiZmlsZV9zaXplIjogZW50cnkuZ2V0KCJmaWxlU2l6ZSIsICIiKSwNCiAgICB9DQoNCg0KZGVmIHByb2Nlc3NfdXJsKHVybDogc3RyKSAtPiBsaXN0W2RpY3Rbc3RyLCBBbnldXToNCiAgICAiIiJEb3dubG9hZCBhbmQgbm9ybWFsaXplIG9uZSBzb3VyY2UgVVJMLiBSZXR1cm5zIGxpc3Qgb2Ygbm9ybWFsaXplZCBlbnRyaWVzLiIiIg0KICAgIGRhdGEgPSBmZXRjaF9qc29uKHVybCkNCiAgICBpZiBkYXRhIGlzIE5vbmU6DQogICAgICAgIHJldHVybiBbXQ0KDQogICAgc291cmNlX25hbWUgPSBkYXRhLmdldCgibmFtZSIsIHVybCkNCiAgICBkb3dubG9hZHMgPSBkYXRhLmdldCgiZG93bmxvYWRzIiwgW10pDQoNCiAgICBpZiBub3QgaXNpbnN0YW5jZShkb3dubG9hZHMsIGxpc3QpOg0KICAgICAgICBwcmludChmIiAgW1dBUk5dIHt1cmx9OiAnZG93bmxvYWRzJyBpcyBub3QgYSBsaXN0LCBza2lwcGluZyIpDQogICAgICAgIHJldHVybiBbXQ0KDQogICAgZW50cmllcyA9IFtub3JtYWxpemVfZW50cnkoc291cmNlX25hbWUsIGUpIGZvciBlIGluIGRvd25sb2FkcyBpZiBpc2luc3RhbmNlKGUsIGRpY3QpXQ0KICAgIHByaW50KGYiICBbT0tdIDt7dXJsfToge3xlbnRyaWVzfSBlbnRyaWVzIGZyb24gJ3tzb3VyY2VfbmFtZX0nIikNCiAgICByZXR1cm4gZW50cmllcwoNCgpkZWYgYnVpbGRfZGF0YXNldCgpIC0+IE5vbmU6DQogICAgdXJscyA9IGV4dHJhY3RfdXJscyhTT1VSRUVfRklMRSkNCiAgICBwcmludChmIkZvdW5kIHtsZW4odXJscyl9IFVSTHMgaW4ge1NTT1VSRUVfRklMRX1cbiIpDQoKICAgIGFsbF9lbnRyaWVzOmxpc3RbZGljdFtzdHIsIEFueV1dID0gW10NCgogICAgIyBGZXRjaCBpbiBwYXJhbGxlbAogICAgd2l0aCBjb25jdXJyZW50LmZ1dHVyZXMuVGhyZWFQb29sRXhlY3V0b3IobWF4X3dvcmtlcnM9TUFYX1dPUktFUlMpIGFzIGV4ZWN1dG9yOg0KICAgICAgICBmdXR1cmVfdG9fdXJsID0ge2V4ZWN1dG9yLnN1Ym1pdChwcm9jZXNzX3VybCwgdSk6IHUgZm9yIHUgaW4gdXJsc30NCiAgICAgICAgZm9yIGZ1dHVyZSBpbiBjb25jdXJyZW50LmZ1dHVyZXMuYXNfY29tcGxldGVkKGZ1dHVyZV90b191cmwpOg0KICAgICAgICAgICAgZW50cmllcyA9IGZ1dHVyZS5yZXN1bHQoKQ0KICAgICAgICAgICAgYWxsX2VudHJpZXMuZXh0ZW5kKGVudHJpZXMpDQoKICAgIHByaW50KGYiXG5Ub3RhbCBlbnRyaWVzIGNvbGxlY3RlZDoge3xlbGwoYWxsX2VudHJpZXMpfSIpDQogICAgDQogICAgaWYgbm90IGFsbF9lbnRyaWVzOg0KICAgICAgICBwcmludCgiTm8gZW50cmllcyBjb2xsZWN0ZWQuIEV4aXRpbmcuIikNCiAgICAgICAgcmV0dXJuDQogICAgDQogICAgIyBEZWR1cGxpY2F0ZSBieSAoc291cmNlLCB0aXRsZSwgcHJpbWFyeV91cmkpDQogICAgc2Vlbjogc2V0W3R1cGxlW3N0ciwgc3RyLCBzdHIgfCBOb25lXV0gPSBzZXQoKQ0KICAgIHVuaXF1ZV9lbnRyaWVzOmxpc3RbZGljdFtzdHIsIEFueV1dID0gW10NCiAgICBmb3IgZSBpbiBhbGxfZW50cmllczoNCiAgICAgICAga2V5ID0gKGVbInNvdXJjZSJdLCBlWyd0aXRsZSddLCBlWydwcmltYXJ5X3VyaSddKQ0KICAgICAgICBpZiBrZXkgbm90IGluIHNlZW46DQogICAgICAgICAgICBzZWVuLmFkZChrZXkpDQogICAgICAgICAgICB1bmlxdWVfZW50cmllcy5hcHBlbmQoZSkNCgogICAgcHJpbnQoZiJVbmlxdWUgZW50cmllcyBhZnRlciBkZWR1cCcgO1t7bGVuKHVuaXF1ZV9lbnRyaWVzfX0iKQ0KCiAgICAjIHNvcnQgYnkgc291cmNlIHRoZW4gdGl0bGUgZm9yIHJlYWRhYmlsaXR5DQogICAgdW5pcXVlX2VudHJpZXMuc29ydChoZXk9bGFtYmRhIHk6ICh5WyJzb3VyY2UiXS5sb3dlcigtKSwgeVsidGl0bGUiXS5sb3dlcigpKSkNCgogICAgIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCiAgICAjIFdyaXRlIGNvbWJpbmVkIEpTT04gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCiAgICB3aXRoIENPTUJJTkVEX0pTT04ub3BlbigidyIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6DQogICAgICAgIGpzb24uZHVtcCh1bmlxdWVfZW50cmllcywgZiwgaW5kZW50PTIsIGVuc3VyZV9hc2NpaT1GYWxzZSkNCiAgICBwcmludChmIkdyb3RlIHtDT01CSU5FRF9KU09OfSIpDQogICAgDQogICAgIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCiAgICAjIFdyaXRlIENSViAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCiAgICBmaWVsZG5hbWVzID0gWyJzb3VyY2UiLCAidGl0bGUiLCAicHJpbWFyeV91cmkiLCAidXJpcyIsICJ1cGxvYWRfZGF0ZSIsICJmaWxlX3NpemUiXQ0KICAgIHdpdGggQ1NWRfRklMRS5vcGVuKCJ3IiwgZW5jb2Rpbmc9InV0Zi04IiwgbmV3bGluZT0iIikgYXMgZjoNCiAgICAgICAgd3JpdGVyID0gY3N2LkRpY3RVcHRlcihmLCAmaWVsZG5hbWVzKQ0KICAgICAgICB3cml0ZXIud3JpdGVfaGVhZGVyKCkNCiAgICAgICAgZm9yIGUgaW4gdW5pcXVlX2VudHJpZXM6DQogICAgICAgICAgICByb3cgPSBkaWN0KGUpDQogICAgICAgICAgICByb3dbInVyaXMiXSA9ICIgIC8gIikuam9pbihlWyJ1cmlzIl0pICMgZmxhdHRlbiBhcnJheSBmb3IgQ1NWIA0KICAgICAgICAgICAgd3JpdGVyLndyaXRlcm93KHJvdykNCiAgICBwcmludChmIldyb3RlIHtDU1ZfRklMRX0iKQ0KCiAgICAjIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCiAgICAjIFdyaXRlIFNRTElURSBfLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCiAgICBpZiBTUUxJVEVfREIuZXhpc3RzKCk6DQogICAgICAgIFFRTElURV9EQS51bmxpbmsoKQ0KICAgIGNvbm4gPSBzcWxpdGUuY29ubmVjdChTUUxJVEVfREIpDQogICAgY3VyID0gY29ubi5jdXJzb3IoKQ0KICAgIGN1ci5leGVjdXRlKCIiIg0KICAgICAgICBSRUFORVQgVEFCTEUgZ2FtZXMgKA0KICAgICAgICAgICAgaWQgSU5URUdFUlwgUFJJTUFSWSBLRVkgQVVUT9JVElPbl9BVTgoc3RyaW5nKQ0KICAgICAgICAgICAgc291cmNlIFRFWFQgTk9UIFNUUlA sDQogICAgICAgICAgICB0aXRsZSBURVhUIE5PVCBTVFJQLA0KICAgICAgICAgICAgcHJpbWFyeV91cmkgVEVYVCwNCiAgICAgICAgICAgIHVyaXMgVEVYVCwNCiAgICAgICAgICAgIHVwbG9hZF9kYXRlIFRFWFQsDQogICAgICAgICAgICBmaWxlX3NpemUgVEVYVAA0KICAgICAgICApDQogICAgICAgICIgIikNCiAgICBjdXIuZXhlY3V0ZSgiQ1JFQVRFIElOREVYIElOXEdBTUVTX19UaXRsZSBPTiBnYW1lcyh0aXRsZSIpIg0KICAgIGN1ci5leGVjdXRlKCJDUkVBVEUgSU5ERVggSU5YR0FNRTUzX19Tb3VyY2UgT04gZ2FtZXMoc291cmNlKSIpDQogICAgY3VyLmV4ZWN1dGUoIkNSRUFURSBJTkRFWCBJTkxHRU1TX19Tb3VyY2VfdGl0bGUgT04gZ2FtZXMoc291cmNlLCB0aXRsZSkiKQ0KDQogICAgZm9yIGUgaW4gdW5pcXVlX2VudHJpZXM6DQogICAgICAgIGN1ci5leGVjdXRlKCIiIg0KICAgICAgICAgICBJTlNFUlQgSU5UT0UgZ2FtZXMgKHNvdXJjZSwgdGl0bGUsIHByaW1hcnlfdXJpLCB1cmxzLCB1cGxvYWRfZGF0ZSwgZmlsZV9zaXplKQ0KICAgICAgICAgICAgVkFMVUVTICg/LCA/LCA/LCA/LCA/LCA/IikNCiAgICAgICAgICAgICgNCiAgICAgICAgICAgICAgICBlWyJzb3VyY2UiXSwNCiAgICAgICAgICAgICAgICBlWyd0aXRsZSddLA0KICAgICAgICAgICAgICAgIGVbJ3ByaW1hcnlfdXJpJ10sDQogICAgICAgICAgICAgICAgIiAgfCAiLicqKGVbInVyaXMiXSkNCiAgICAgICAgICAgICAgICBlWyd1cGxvYWRfZGF0ZSddLA0KICAgICAgICAgICAgICAgIGVbJ2ZpbGVfc2l6ZSddDQogICAgICAgICAgICApDQogICAgICAgICIgIikNCiAgICBjb25uLmNvbW1pdCgpDQogICAgY29ubmxvc2UoKQ0KICAgIHByaW50KGYiV3JvdGUge1NRTElURV9EQX0iKQ0KCiAgICBwcmludCgiXG4gRG9uZSEgWW9uIGNhbiBub3cgc2VhcmNoIHRoZSBkYXRhc2V0IHVzaW5nIHRoZSBzZWFyY2ggc2NyaXB0LiIpCg0KZGVmIHNlYXJjaF9kYXRhc2V0KA0KICAgIHF1ZXJ5OiBzdHIsDQogICAgZGJfcGF0aDogUGF0aCA9IFNRTElURV9EQSwNCiAgICBsaW1pdDogaW50ID0gMjANCikgLT4gbGlzdFtkaWN0W3N0ciwgQW55XV06DQogICAgIiIiU2VhcmNoIHRoZSBTUUxpdGUgZGF0YWJhc2UgYnkgdGl0bGUgKGNhc2UtaW5zZW5zaXRpdmUsIElSSSkuIiIiDQogICAgY29ubiA9IHNxbGl0ZS5jb25uZWN0KGRiX3BhdGgpDQogICAgY29ubi5yb3dfZmFjdG9yeSA9IHNxbGl0ZS5Sb3cNCiAgICBjdXIgPSBjb25uLmN1cnNvcigpDQogICAgbGlrZV9wYXR0ZXJuID0gZiIlO3twfSIiDQogICAgY3VyLmV4ZWN1dGUoIiIiDQogICAgICAgIFNFTEVDVCBzb3VyY2UsIHRpdGxlLCBwcmltYXJ5X3VyaSwgdXJpcywgdXBsb2FkX2RhdGUsIGZpbGVfc2l6ZQ0KICAgICAgICBGUk9NIGdhbWVzDQogICAgICAgIFdIRVJFIHRpdGxlIElSSSA/DQogICAgICAgIE9SRERFUiBCWSBzb3VyY2UsIHRpdGxlDQogICAgICAgIExJTUlUID8NCiAgICAiIiIsDQogICAgICAgIChsaWtlX3BhdHRlcm4sIGxpbWl0KSwpDQogICAgcm93cyA9IFtkaWN0KHIpIGZvciByIGluIGN1ci5mZXRjaGFsbCgpXQ0KICAgIGNvbm4uY2xvc2UoKQ0KICAgIHJldHVybiByb3dzDQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6DQogICAgYnVpbGRfZGF0YXNldCgpPw==
+"""
+Build a searchable dataset from Hydra JSON source links.
+
+Reads a list of URLs from a markdown/text file, fetches each JSON,
+normalizes the entries into a common schema, and saves the result
+to JSON, CSV, and SQLite formats for searching.
+
+Usage:
+    python build_dataset.py
+"""
+
+from __future__ import annotations
+
+import concurrent.futures
+import csv
+import json
+import re
+import sqlite3
+from pathlib import Path
+from typing import Any
+
+import requests
+
+# ---------------------------------------------------------------------------
+# Configuration
+# ---------------------------------------------------------------------------
+
+SOURCE_FILE = Path("C:/Users/john/Downloads/Untitled-1.md")
+OUTPUT_DIR = Path(__file__).resolve().parent / "output"
+OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+
+COMBINED_JSON = OUTPUT_DIR / "all_games.json"
+CSV_FILE = OUTPUT_DIR / "all_games.csv"
+SQLITE_DB = OUTPUT_DIR / "all_games.db"
+
+REQUEST_TIMEOUT = 30  # seconds
+MAX_WORKERS = 8  # parallel downloads
+
+
+def extract_urls(markdown_path: Path) -> list[str]:
+    """Extract http(s) URLs from a markdown/text file, one per line."""
+    urls: list[str] = []
+    url_pattern = re.compile(r"https?://[^\s\)]+")
+    with markdown_path.open("r", encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if not line:
+                continue
+            match = url_pattern.search(line)
+            if match:
+                url = match.group(0).rstrip("),.")
+                urls.append(url)
+    return urls
+
+
+def fetch_json(url: str) -> dict[str, Any] | None:
+    """Fetch a single JSON URL and return the parsed dict, or None on failure."""
+    try:
+        resp = requests.get(url, timeout=REQUEST_TIMEOUT, headers={"User-Agent": "Mozilla/5.0"})
+        resp.raise_for_status()
+        return resp.json()
+    except Exception as exc:  # noqa: BLE001
+        print(f"  [ERROR] {url}: {exc}")
+        return None
+
+
+def normalize_entry(source_name: str, entry: dict[str, Any]) -> dict[str, Any]:
+    """Normalize a single download entry into a common schema."""
+    return {
+        "source": source_name,
+        "title": entry.get("title", ""),
+        "uris": entry.get("uris", []),
+        "primary_uri": entry.get("uris", [None])[0] if entry.get("uris") else None,
+        "upload_date": entry.get("uploadDate", ""),
+        "file_size": entry.get("fileSize", ""),
+    }
+
+
+def process_url(url: str) -> list[dict[str, Any]]:
+    """Download and normalize one source URL. Returns list of normalized entries."""
+    data = fetch_json(url)
+    if data is None:
+        return []
+
+    source_name = data.get("name", url)
+    downloads = data.get("downloads", [])
+
+    if not isinstance(downloads, list):
+        print(f"  [WARN] {url}: 'downloads' is not a list, skipping")
+        return []
+
+    entries = [normalize_entry(source_name, e) for e in downloads if isinstance(e, dict)]
+    print(f"  [OK] {url}: {len(entries)} entries from '{source_name}'")
+    return entries
+
+
+def build_dataset() -> None:
+    urls = extract_urls(SOURCE_FILE)
+    print(f"Found {len(urls)} URLs in {SOURCE_FILE}\n")
+
+    all_entries: list[dict[str, Any]] = []
+
+    # Fetch in parallel
+    with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
+        future_to_url = {executor.submit(process_url, u): u for u in urls}
+        for future in concurrent.futures.as_completed(future_to_url):
+            entries = future.result()
+            all_entries.extend(entries)
+
+    print(f"\nTotal entries collected: {len(all_entries)}")
+
+    if not all_entries:
+        print("No entries collected. Exiting.")
+        return
+
+    # Deduplicate by (source, title, primary_uri)
+    seen: set[tuple[str, str, str | None]] = set()
+    unique_entries: list[dict[str, Any]] = []
+    for e in all_entries:
+        key = (e["source"], e["title"], e["primary_uri"])
+        if key not in seen:
+            seen.add(key)
+            unique_entries.append(e)
+
+    print(f"Unique entries after dedup: {len(unique_entries)}")
+
+    # Sort by source then title for readability
+    unique_entries.sort(key=lambda x: (x["source"].lower(), x["title"].lower()))
+
+    # ---------- Write combined JSON ----------
+    with COMBINED_JSON.open("w", encoding="utf-8") as f:
+        json.dump(unique_entries, f, indent=2, ensure_ascii=False)
+    print(f"Wrote {COMBINED_JSON}")
+
+    # ---------- Write CSV ----------
+    fieldnames = ["source", "title", "primary_uri", "uris", "upload_date", "file_size"]
+    with CSV_FILE.open("w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=fieldnames)
+        writer.writeheader()
+        for e in unique_entries:
+            row = dict(e)
+            row["uris"] = " || ".join(e["uris"])  # flatten array for CSV
+            writer.writerow(row)
+    print(f"Wrote {CSV_FILE}")
+
+    # ---------- Write SQLite ----------
+    if SQLITE_DB.exists():
+        SQLITE_DB.unlink()
+    conn = sqlite3.connect(SQLITE_DB)
+    cur = conn.cursor()
+    cur.execute(
+        """
+        CREATE TABLE games (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            source TEXT NOT NULL,
+            title TEXT NOT NULL,
+            primary_uri TEXT,
+            uris TEXT,
+            upload_date TEXT,
+            file_size TEXT
+        )
+        """
+    )
+    cur.execute("CREATE INDEX idx_games_title ON games(title)")
+    cur.execute("CREATE INDEX idx_games_source ON games(source)")
+    cur.execute("CREATE INDEX idx_games_source_title ON games(source, title)")
+
+    for e in unique_entries:
+        cur.execute(
+            """
+            INSERT INTO games (source, title, primary_uri, uris, upload_date, file_size)
+            VALUES (?, ?, ?, ?, ?, ?)
+            """,
+            (
+                e["source"],
+                e["title"],
+                e["primary_uri"],
+                " || ".join(e["uris"]),
+                e["upload_date"],
+                e["file_size"],
+            ),
+        )
+    conn.commit()
+    conn.close()
+    print(f"Wrote {SQLITE_DB}")
+
+    print("\nDone! You can now search the dataset using the search script.")
+
+
+def search_dataset(
+    query: str, db_path: Path = SQLITE_DB, limit: int = 20
+) -> list[dict[str, Any]]:
+    """Search the SQLite database by title (case-insensitive, LIKE)."""
+    conn = sqlite3.connect(db_path)
+    conn.row_factory = sqlite3.Row
+    cur = conn.cursor()
+    like_pattern = f"%{query}%"
+    cur.execute(
+        """
+        SELECT source, title, primary_uri, uris, upload_date, file_size
+        FROM games
+        WHERE title LIKE ?
+        ORDER BY source, title
+        LIMIT ?
+        """,
+        (like_pattern, limit),
+    )
+    rows = [dict(r) for r in cur.fetchall()]
+    conn.close()
+    return rows
+
+
+if __name__ == "__main__":
+    build_dataset()
