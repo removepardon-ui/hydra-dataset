@@ -1,2 +1,76 @@
-IiIiDQpTZWFyY2ggdGhlIEh5ZHJhIGdhbWUgZGF0YXNldC4NCg0KVXNhZzogDQogICAgcHl0aG9uIHNlYXJjaC5weSA8cXVlcnk+IFstbGltaXQgMjBdDQogICAgcHl0aG9uIHNlYXJjaC5weSAtLWludGVyYWN0aXZlDQoiIiINCg0KZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucyDQoKaW1wb3J0IGFyZ3BhcnNlDQppbXBvcnQgc3lzDQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgNCgpmcm9tIGJ1aWxkX2RhdGFzZXQgaW1wb3J0IFNRTElURV9EQiwgc2VhcmNoX2RhdGFzZXQNCg0KZGVmIHByaW50X3Jlc3VsdHMocmVzdWx0czogbGlzdFtkaWN0XSwgcXVlcnk6IHN0cikgLT4gTm9uZToNCiAgICBpZiBub3QgcmVzdWx0czoNCiAgICAgICAgcHJpbnQoZiJObyByZXN1bHRzIGZvdW5kIGZvcigneyhxdWVyeX0nKQ0KICAgICAgICByZXR1cm4NCgogICAgcHJpbnQoZiJcbiRmb3VuZCB7bGVuKHJlc3VsdHN9IHJlc3VsdCgpfSBmb3IgJ3txdWVyeX0nOlxuIikNCiAgICBmb3IgaSwgciBpbiBlbnVtZXJhdGUocmVzdWx0cywgMSk6DQogICAgICAgIHVyaXMgPSByLmdldCgidXJpcyIsICIiKQ0KICAgICAgICB1cmkgbGlzdCA9IHVyaXMuc3BsaXQoIiAgfCAiKSBpZiB1cmlzIGVsc2UgW10NCiAgICAgICAgcHJpbnQoZiIgICB7aS4gWydyW3NvdXJjZV0nIFJ7clsndGl0bGUnfV0iKQ0KICAgICAgICBwcmludChmIiAgICBTaXplOiB7clsnZmlsZV9zaXplXX0gfCBVcGxvYWRlZDogHXsnJ3VwbG9hZF9kYXRlXX0iKQ0KICAgICAgICBwcmludChmIiAgICBMaW5rOiB7clsncHJpbWFyeV91cmk6XX0iKQ0KICAgICAgICBpZiBsZW4odXJfbGlzdCkgPiAxOg0KICAgICAgICAgICAgZm9yIGV4dHJhIGluIHVyaV9saXN0WzE6Og0KICAgICAgICAgICAgICAgIHByaW50KGYiICAgICBBbHQ6ICAJIixgKT0
-dXJpKQ0KICAgICAgICBwcmludCgpDQoNCmRlZiBpbnRlcmFjdGl2ZSgpIC0+IE5vbmU6DQogICAgcHJpbnQoIkhydHJhIEdhbWVzIFNlYXJjaCAodHlwZSAndWl0JSB0byBleGl0KSIpDQogICAgd2hpbGUgVHJ1ZToNCiAgICAgICAgdHJ5Og0KICAgICAgICAgICAgcSA9IGlucHV0KFxuU2VhcmNoID4gIikuZHN0cmlwKCkNCiAgICAgICAgZXhjZXB0IChFT0ZFcnJvciwgS2V5Ym9hcmRJbnRlcnJ1cHQpOg0KICAgICAgICAgICAgcHJpbnQoIlxuR29vZGJ5ZSEiKQ0KICAgICAgICAgICAgYnJlYWsNCiAgICAgICAgaWYgbm90IHE6DQogICAgICAgICAgICBjb250aW51ZQ0KICAgICAgICBpZiBxLmxvd2VyKCkgaW4gKCJxdWl0IiwgImV4aXQiLCAiciIpOg0KICAgICAgICAgICAgcHJpbnQoIkdvb2RiZXkhIikNCiAgICAgICAgICAgIGJyZWFrDQogICAgICAgIHJlc3VsdHMgPSBzZWFyY2hfZGF0YXNldChxKQ0KICAgICAgICBwcmludF9yZXN1bHRzKHJlc3VsdHMsIHEpDQoNCmRlZiBtYWluKCkgLT4gTm9uZToNCiAgICBwYXJzZXIgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj0iU2VhcmNoIHRoZSBIeWRyYSBnYW1lcyBkYXRhc2V0IikNCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KHF1ZXJ5LCBuYXJncz0iPyIsIGhlbHA9IlNlYXJjaCBxdWVyeSAoZ2FtZSB0aXRsZSBrZXl3b3JkKSIpDQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgNCiAgICAgICAgIi0tbGltaXQiLCB0eXBlPWludCwgZGVmYXVsdD0yMCwgaGVscD0iTWF4IHJlc3VsdHMgdG8gc2hvdyAoZGVmYXVsdDogMjApIg0KICAgICkNCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KA0KICAgICAgICAiLS1pbnRlcmFjdGl2ZSIsICItaSIsIGFjdGlvbj0ic3RvcmVfdHJ1ZSIsIGhlbHA9IkludGVyYWN0aXZlIHNlYXJjaCBtb2RlIg0KICAgICkNCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQ0KDQogICAgaWYgYXJncy5pbnRlcmFjdGl2ZToNCiAgICAgICAgaW50ZXJhY3RpdmUoKQ0KICAgICAgICByZXR1cm4NCgogICAgaWYgbm90IGFyZ3MucXVlcnk6DQogICAgICAgIHBhcnNlci5wcmludF9oZWxwKCkNCiAgICAgICAgc3lzLmV4aXQoMSkNCgogICAgcmVzdWx0cyA9IHNlYXJjaF9kYXRhc2V0KGFyZ3MucXVlcnksIGxpbWl0PWFyZ3MubGltaXQpDQogICAgcHJpbnRfcmVzdWx0cyhyZXN1bHRzLCBhcmdzLnF1ZXJ5KQoNCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6DQogICAgbWFpbigpPw==
+"""
+Search the Hydra games dataset.
+
+Usage:
+    python search.py <query> [--limit 20]
+    python search.py --interactive
+
+from __future__ import annotations
+
+import argparse
+import sys
+from pathlib import Path
+
+from build_dataset import SQLITE_DB, search_dataset
+
+
+def print_results(results: list[dict], query: str) -> None:
+    if not results:
+        print(f"No results found for '{query}'")
+        return
+
+    print(f"\nFound {len(results)} result(s) for '{query}':\n")
+    for i, r in enumerate(results, 1):
+        uris = r.get("uris", "")
+        uri_list = uris.split(" || ") if uris else []
+        print(f"  {i}. [{r['source']}] {r['title']}")
+        print(f"     Size: {r['file_size']} | Uploaded: {r['upload_date']}")
+        print(f"     Link: {r['primary_uri']}")
+        if len(uri_list) > 1:
+            for extra in uri_list[1:]:
+                print(f"     Alt:  {extra}")
+        print()
+
+
+def interactive() -> None:
+    print("Hydra Games Search (type 'quit' to exit)")
+    while True:
+        try:
+            q = input("\nSearch > ").strip()
+        except (EOFError, KeyboardInterrupt):
+            print("\nGoodbye!")
+            break
+        if not q:
+            continue
+        if q.lower() in ("quit", "exit", "q"):
+            print("Goodbye!")
+            break
+        results = search_dataset(q)
+        print_results(results, q)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Search the Hydra games dataset")
+    parser.add_argument("query", nargs="?", help="Search keyword to match against game titles (case-insensitive, partial match)")
+    parser.add_argument(
+        "--limit", type=int, default=20, help="Max results to show (default: 20)"
+    )
+    parser.add_argument(
+        "--interactive", "-i", action="store_true", help="Interactive search mode"
+    )
+    args = parser.parse_args()
+
+    if args.interactive:
+        interactive()
+        return
+
+    if not args.query:
+        parser.print_help()
+        sys.exit(1)
+
+    results = search_dataset(args.query, limit=args.limit)
+    print_results(results, args.query)
+
+
+if __name__ == "__main__":
+    main()
