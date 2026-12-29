@@ -1,5 +1,5 @@
-### WARNING VIBE CODED
-# Hydra Dataset Builder
+# WARNING!! VIBE CODED!!
+## Hydra Dataset Builder
 
 Build a searchable dataset from [Hydra](https://hydra.launcher/) JSON source links.
 
